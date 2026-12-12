@@ -2,12 +2,12 @@ name = "marmot"
 version = "1.9.1"
 description = "Type-safe SQL for SQLite in Gleam. Write .sql files, generate typed functions. Inspired by Squirrel."
 licences = ["MIT"]
-repository = { type = "github", user = "pairshaped", repo = "marmot" }
+repository = { type = "github", user = "pairshaped", repo = "marmot-gleam" }
 target = "erlang"
 links = [
-  { title = "Internals", href = "https://github.com/pairshaped/marmot/blob/master/src/marmot/internal/README.md" },
-  { title = "Benchmark report", href = "https://github.com/pairshaped/marmot/blob/master/BENCHMARK_REPORT.md" },
-  { title = "llms.txt", href = "https://raw.githubusercontent.com/pairshaped/marmot/refs/heads/master/llms.txt" },
+  { title = "Internals", href = "https://github.com/pairshaped/marmot-gleam/blob/master/src/marmot/internal/README.md" },
+  { title = "Benchmark report", href = "https://github.com/pairshaped/marmot-gleam/blob/master/BENCHMARK_REPORT.md" },
+  { title = "llms.txt", href = "https://raw.githubusercontent.com/pairshaped/marmot-gleam/refs/heads/master/llms.txt" },
 ]
 
 [dependencies]
